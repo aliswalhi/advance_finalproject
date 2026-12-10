@@ -1,0 +1,20 @@
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.env
+report.txt
+
+# Generated files and local caches
+.cache/
+*.tmp
+*.temp
+*.swp
+
+# Exported monthly reports
+*_[Rr]eport.txt
+monthly-reports/
